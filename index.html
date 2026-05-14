@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokemon Dashboard UI</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="main">
+
+    <div class="bg-circle1"></div>
+    <div class="bg-circle2"></div>
+
+    <div class="nav">
+      <div class="menu-btn">
+        <i class="ri-menu-line"></i>
+      </div>
+
+      <img
+        class="logo"
+        src="https://upload.wikimedia.org/wikipedia/commons/9/98/International_Pok%C3%A9mon_logo.svg"
+        alt="pokemon"
+      />
+
+      <div class="theme-btn">
+        <i class="ri-sun-line"></i>
+      </div>
+    </div>
+
+    <div class="search-section">
+
+      <div class="search-box">
+        <i class="ri-search-line"></i>
+        <input type="text" placeholder="Search for a Pokémon...">
+      </div>
+
+      <div class="filter-wrapper">
+        <div class="filter-btn">
+          Filter by types (1)
+          <i class="ri-arrow-down-s-line"></i>
+        </div>
+
+        <div class="small-filter">
+          <i class="ri-equalizer-line"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="cards">
+
+      <div class="card green-border">
+        <div class="card-top">
+          <div class="number">#0908</div>
+          <i class="ri-heart-line heart"></i>
+        </div>
+
+        <div class="pokemon-img">
+          <img src="https://img.pokemondb.net/artwork/large/meowscarada.jpg" alt="meowscarada">
+        </div>
+
+        <h2>Meowscarada</h2>
+
+        <div class="bottom-row">
+          <div class="type grass">
+            <i class="ri-leaf-fill"></i>
+            GRASS
+          </div>
+
+          <div class="arrow-btn">
+            <i class="ri-arrow-right-line"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="card blue-border">
+        <div class="card-top">
+          <div class="number">#0624</div>
+          <i class="ri-heart-line heart"></i>
+        </div>
+
+        <div class="pokemon-img">
+          <img src="https://img.pokemondb.net/artwork/large/pawniard.jpg" alt="pawniard">
+        </div>
+
+        <h2>Pawniard</h2>
+
+        <div class="bottom-row">
+          <div class="type dark">
+            <i class="ri-moon-fill"></i>
+            DARK / STEEL
+          </div>
+
+          <div class="arrow-btn">
+            <i class="ri-arrow-right-line"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="card orange-border">
+        <div class="card-top">
+          <div class="number">#0229</div>
+          <i class="ri-heart-line heart"></i>
+        </div>
+
+        <div class="pokemon-img">
+          <img src="https://img.pokemondb.net/artwork/large/houndoom.jpg" alt="houndoom">
+        </div>
+
+        <h2>Houndoom</h2>
+
+        <div class="bottom-row">
+          <div class="type fire">
+            <i class="ri-fire-fill"></i>
+            DARK / FIRE
+          </div>
+
+          <div class="arrow-btn">
+            <i class="ri-arrow-right-line"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="card blue-border">
+        <div class="card-top">
+          <div class="number">#0686</div>
+          <i class="ri-heart-line heart"></i>
+        </div>
+
+        <div class="pokemon-img">
+          <img src="https://img.pokemondb.net/artwork/large/inkay.jpg" alt="inkay">
+        </div>
+
+        <h2>Inkay</h2>
+
+        <div class="bottom-row">
+          <div class="type water">
+            <i class="ri-drop-fill"></i>
+            DARK / PSYCHIC
+          </div>
+
+          <div class="arrow-btn">
+            <i class="ri-arrow-right-line"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="info-section">
+
+      <div class="info-box">
+        <div class="info-icon blue-icon">
+          <i class="ri-compass-3-fill"></i>
+        </div>
+
+        <div class="info-text">
+          <h3>Explore</h3>
+          <p>Discover all your favorite Pokémon</p>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <div class="info-icon green-icon">
+          <i class="ri-leaf-fill"></i>
+        </div>
+
+        <div class="info-text">
+          <h3>Filter</h3>
+          <p>Find Pokémon by types and abilities</p>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <div class="info-icon yellow-icon">
+          <i class="ri-star-fill"></i>
+        </div>
+
+        <div class="info-text">
+          <h3>Collection</h3>
+          <p>Save and manage your collection</p>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <div class="info-icon purple-icon">
+          <i class="ri-bar-chart-fill"></i>
+        </div>
+
+        <div class="info-text">
+          <h3>Stats</h3>
+          <p>View stats and learn about Pokémon</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer">
+      © 2024 Pokémon. All rights reserved.
+    </div>
+
+  </div>
+
+</body>
+</html>
